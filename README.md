@@ -56,11 +56,11 @@ Fiyat spektrumunun devasa genişliği ($14 USD$ ile $32.728 USD$ arası) sebebiy
 ## 🚀 Kurulum ve Çalıştırma
 
 1. Gereksinimleri Yükleyin
-pip install pandas numpy scikit-learn lightgbm xgboost joblib
+  *pip install pandas numpy scikit-learn lightgbm xgboost joblib
 
 2. Veriyi İşleyin (ETL & Feature Pipeline)
-python main.py
+  *python main.py
 
 3. Modelleri Yarıştırın ve Şampiyonu Kaydedin
-python train_model.py
+  *python train_model.py
 
